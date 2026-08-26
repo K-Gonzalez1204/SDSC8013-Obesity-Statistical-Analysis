@@ -1,0 +1,15 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/
+data/processed/
+output/
+reports/
+*.log
+*.html
+.DS_Store
+Thumbs.db
+.env*
+*.local
